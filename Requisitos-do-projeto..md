@@ -22,7 +22,7 @@
  RNF-08:  Em dúvidas sobre o resultado do laudo gerado, sugerir ao médico agenda em aberto para novo exame. \
  RNF-09:  A IA deverá manter padrões mínimos validados de sensibilidade e especificidade, com laudos validados pelo médico, guardando em rede esses acertos para aprendizado contínuo da mesma. 
 
-## Requisitos de Domínio\
+## Requisitos de Domínio
 
 
  RD-01: O sistema deverá seguir a LGPD. \
